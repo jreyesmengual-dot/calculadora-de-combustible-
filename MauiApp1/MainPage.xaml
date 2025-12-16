@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Margin="24">
+            <Grid
+            RowDefinitions="Auto,Auto,Auto"
+            Padding="12"
+            >
+                <Border
+                Padding="12">
+                    <Grid
+                ColumnDefinitions="*,*"
+                RowDefinitions="Auto,Auto">
+                        <Label
+                        Text="Kilometros Recorridos:"
+                        VerticalOptions="Center"
+                        x:Name="Label_Km_Recorridos"/>
+                        <Entry
+                        Grid.Column="1"
+                        x:Name="EntryKm"/>
+                        <Label
+                        Text="Litros de Combustible Consumidos:"
+                        Grid.Row="1"
+                        VerticalOptions="Center"
+                        x:Name="LableCombustible"/>
+                        <Entry
+                        Grid.Column="1"
+                        Grid.Row="1"
+                        x:Name="Entry_Lconsumidos"/>
+                    </Grid>
+                </Border>
+
+                <HorizontalStackLayout
+                Grid.Row="1"
+                HorizontalOptions="Center"
+                Spacing="10"
+                Padding="10">
+                    <Button
+                    Text="Calcular"
+                    Clicked="BotonCalcular"/>
+                    <Button
+                    Text="Borrar"
+                    Clicked="BotonBorrar"/>
+                </HorizontalStackLayout>
+
+                <Border
+                Padding="12"
+                Grid.Row="2">
+                    <Grid
+                    ColumnDefinitions="*,*"
+                    RowDefinitions="Auto,Auto">
+                        <Label
+                        Text="Consumo de litros/100 km:"
+                        VerticalOptions="Center"/>
+                        <Label
+                        Grid.Column="1"
+                        x:Name="Consumo100Km"
+                        HorizontalOptions="Center"/>
+                        <Label
+                        Text="Litros de Combustible Consumidos:"
+                        Grid.Row="1"
+                        VerticalOptions="Center"/>
+                        <Label
+                        Grid.Column="1"
+                        Grid.Row="1"
+                        x:Name="LitrosConsumidos"
+                        HorizontalOptions="Center"/>
+                    </Grid>
+                </Border>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+
+
+</ContentPage>
